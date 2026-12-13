@@ -1,0 +1,1147 @@
+{
+ "source": "har",
+ "n_days": 67400,
+ "n_shift_days": 32144,
+ "step": 5,
+ "dims": [
+  "Timing",
+  "Duration",
+  "Frequency",
+  "Transition",
+  "Spatial pattern"
+ ],
+ "model_input_share": {
+  "per_feature": 0.6353305604397746,
+  "magnitude": 0.1948093411578572,
+  "change_point": 0.16986009840236826
+ },
+ "features": [
+  {
+   "name": "a:n_out_of_home",
+   "label": "Outings per day",
+   "dim": "Frequency",
+   "share": 0.04382410221052141,
+   "share_shift_days": 0.04981101205561072,
+   "direct": 0.185361431816431,
+   "magnitude": 0.04460768312119113,
+   "change_point": 0.040476415560559996
+  },
+  {
+   "name": "a:min_working",
+   "label": "Working duration",
+   "dim": "Duration",
+   "share": 0.028677068590205104,
+   "share_shift_days": 0.03397712167442929,
+   "direct": 0.07791718074191901,
+   "magnitude": 0.04852315955462394,
+   "change_point": 0.04970659338013401
+  },
+  {
+   "name": "a:t_bed",
+   "label": "Bedtime",
+   "dim": "Timing",
+   "share": 0.01821032264074284,
+   "share_shift_days": 0.02111798349614418,
+   "direct": 0.05779425998297025,
+   "magnitude": 0.027432457702942538,
+   "change_point": 0.028263378099425758
+  },
+  {
+   "name": "a:min_leaving_home",
+   "label": "Leaving-home duration",
+   "dim": "Duration",
+   "share": 0.01742773924064985,
+   "share_shift_days": 0.018637885497555105,
+   "direct": 0.08303246070680836,
+   "magnitude": 0.01919188395892173,
+   "change_point": 0.010315588342045823
+  },
+  {
+   "name": "a:nout_morn",
+   "label": "Outings (morning, 06\u201312)",
+   "dim": "Frequency",
+   "share": 0.016975714762945557,
+   "share_shift_days": 0.01723797871616038,
+   "direct": 0.055972258044021644,
+   "magnitude": 0.03513811276885977,
+   "change_point": 0.026377846541595057
+  },
+  {
+   "name": "a:min_toilet_total",
+   "label": "Toileting duration, total",
+   "dim": "Duration",
+   "share": 0.01635676846895885,
+   "share_shift_days": 0.018438775746904643,
+   "direct": 0.07494162506248091,
+   "magnitude": 0.012571063332637456,
+   "change_point": 0.01689693246667336
+  },
+  {
+   "name": "a:t_first_out",
+   "label": "First outing time",
+   "dim": "Timing",
+   "share": 0.015865260337374926,
+   "share_shift_days": 0.01654579925803436,
+   "direct": 0.057728311769830565,
+   "magnitude": 0.01789394423816823,
+   "change_point": 0.02882940498588541
+  },
+  {
+   "name": "a:rest_morn",
+   "label": "Rest duration (morning, 06\u201312)",
+   "dim": "Duration",
+   "share": 0.0156886492787555,
+   "share_shift_days": 0.0156884085565055,
+   "direct": 0.0728918717599359,
+   "magnitude": 0.014625530552215892,
+   "change_point": 0.014920113351526378
+  },
+  {
+   "name": "a:n_working",
+   "label": "Working bouts per day",
+   "dim": "Frequency",
+   "share": 0.015518086480935602,
+   "share_shift_days": 0.01835473012274818,
+   "direct": 0.04860979029108557,
+   "magnitude": 0.030341599786406437,
+   "change_point": 0.02260484406911298
+  },
+  {
+   "name": "a:out_night",
+   "label": "Out-of-home duration (night, 22\u201306)",
+   "dim": "Duration",
+   "share": 0.0144584740033475,
+   "share_shift_days": 0.012899044363057393,
+   "direct": 0.07773643381455914,
+   "magnitude": 0.004840690064420987,
+   "change_point": 0.013277849712882945
+  },
+  {
+   "name": "a:sleep_night",
+   "label": "Sleep duration (night, 22\u201306)",
+   "dim": "Duration",
+   "share": 0.013324579588818738,
+   "share_shift_days": 0.012926899467705148,
+   "direct": 0.04655191809299118,
+   "magnitude": 0.025643240350568683,
+   "change_point": 0.02962590800815809
+  },
+  {
+   "name": "a:n_sleep",
+   "label": "Sleep bouts per day",
+   "dim": "Frequency",
+   "share": 0.013185502194086793,
+   "share_shift_days": 0.013666343758854178,
+   "direct": 0.05053163074964096,
+   "magnitude": 0.017802534807054023,
+   "change_point": 0.01639108837366707
+  },
+  {
+   "name": "a:out_morn",
+   "label": "Out-of-home duration (morning, 06\u201312)",
+   "dim": "Duration",
+   "share": 0.013101819021130593,
+   "share_shift_days": 0.014280932199729908,
+   "direct": 0.044816915244739554,
+   "magnitude": 0.01846823632148515,
+   "change_point": 0.028468012546438135
+  },
+  {
+   "name": "a:min_personal_hygiene",
+   "label": "Personal hygiene duration",
+   "dim": "Duration",
+   "share": 0.013054368383747008,
+   "share_shift_days": 0.014785068912817648,
+   "direct": 0.06856504367750364,
+   "magnitude": 0.008788865056584935,
+   "change_point": 0.00854127075784072
+  },
+  {
+   "name": "a:min_dinner",
+   "label": "Dinner duration",
+   "dim": "Duration",
+   "share": 0.013000749325526773,
+   "share_shift_days": 0.011717170215065109,
+   "direct": 0.06965096179072916,
+   "magnitude": 0.007917910120796717,
+   "change_point": 0.006063078708008514
+  },
+  {
+   "name": "a:active_morn",
+   "label": "Active-at-home duration (morning, 06\u201312)",
+   "dim": "Duration",
+   "share": 0.012820581715069434,
+   "share_shift_days": 0.012172371710242259,
+   "direct": 0.06409418623294509,
+   "magnitude": 0.010082111810278882,
+   "change_point": 0.010972776039185674
+  },
+  {
+   "name": "a:rest_bedroom_daytime",
+   "label": "Daytime rest in the bedroom",
+   "dim": "Spatial pattern",
+   "share": 0.012680954539882553,
+   "share_shift_days": 0.014942679779586125,
+   "direct": 0.028220250302721243,
+   "magnitude": 0.02475567417390988,
+   "change_point": 0.025448530208373985
+  },
+  {
+   "name": "a:nap_n",
+   "label": "Nap bouts per day",
+   "dim": "Frequency",
+   "share": 0.012644232233974189,
+   "share_shift_days": 0.013003634801011922,
+   "direct": 0.04740079886027405,
+   "magnitude": 0.02257385981503933,
+   "change_point": 0.013264398666010997
+  },
+  {
+   "name": "a:min_out_of_home",
+   "label": "Out-of-home duration",
+   "dim": "Duration",
+   "share": 0.01248549574003321,
+   "share_shift_days": 0.013151778759121664,
+   "direct": 0.03268113025315395,
+   "magnitude": 0.01813666417989875,
+   "change_point": 0.03342695892220529
+  },
+  {
+   "name": "a:n_kitchen_visits",
+   "label": "Kitchen visits per day",
+   "dim": "Spatial pattern",
+   "share": 0.012316548969410021,
+   "share_shift_days": 0.012487132030258873,
+   "direct": 0.06161315768954064,
+   "magnitude": 0.011315304372185444,
+   "change_point": 0.010603663471352368
+  },
+  {
+   "name": "a:zmin_bedroom",
+   "label": "Bedroom occupancy duration",
+   "dim": "Spatial pattern",
+   "share": 0.012013185119217357,
+   "share_shift_days": 0.012823830451718587,
+   "direct": 0.031042165565922434,
+   "magnitude": 0.022548872391620848,
+   "change_point": 0.02996582246812086
+  },
+  {
+   "name": "a:sleep_eve",
+   "label": "Sleep duration (evening, 18\u201322)",
+   "dim": "Duration",
+   "share": 0.011918188625738903,
+   "share_shift_days": 0.013691775757471455,
+   "direct": 0.03208037221713364,
+   "magnitude": 0.022506386636222397,
+   "change_point": 0.0188513015458977
+  },
+  {
+   "name": "a:nmeal_eve",
+   "label": "Eating occasions (evening, 18\u201322)",
+   "dim": "Frequency",
+   "share": 0.011752226502761143,
+   "share_shift_days": 0.011093946703094425,
+   "direct": 0.051657478876714874,
+   "magnitude": 0.018838150241429912,
+   "change_point": 0.011931181361586376
+  },
+  {
+   "name": "a:rest_night",
+   "label": "Rest duration (night, 22\u201306)",
+   "dim": "Duration",
+   "share": 0.011732572186287307,
+   "share_shift_days": 0.01244898327469481,
+   "direct": 0.03136691012084224,
+   "magnitude": 0.023982820162594055,
+   "change_point": 0.021366550342343353
+  },
+  {
+   "name": "a:bedroom_daytime",
+   "label": "Bedroom occupancy outside the night",
+   "dim": "Spatial pattern",
+   "share": 0.011651431453868502,
+   "share_shift_days": 0.013710883358469329,
+   "direct": 0.02084955580314864,
+   "magnitude": 0.024963641432246438,
+   "change_point": 0.02754212155837553
+  },
+  {
+   "name": "a:zmin_outside_home",
+   "label": "Outside-home occupancy duration",
+   "dim": "Spatial pattern",
+   "share": 0.011567261388563975,
+   "share_shift_days": 0.012881386055561283,
+   "direct": 0.026544126667983687,
+   "magnitude": 0.017743992932412283,
+   "change_point": 0.032686128497683965
+  },
+  {
+   "name": "a:n_dinner",
+   "label": "Dinner bouts per day",
+   "dim": "Frequency",
+   "share": 0.0114937922145887,
+   "share_shift_days": 0.009807354354666372,
+   "direct": 0.0537394809099733,
+   "magnitude": 0.01650441723780423,
+   "change_point": 0.006617767864075597
+  },
+  {
+   "name": "a:active_aft",
+   "label": "Active-at-home duration (afternoon, 12\u201318)",
+   "dim": "Duration",
+   "share": 0.011128746713076018,
+   "share_shift_days": 0.012896623424335438,
+   "direct": 0.027466841084741057,
+   "magnitude": 0.021809753105055823,
+   "change_point": 0.02323180451405281
+  },
+  {
+   "name": "a:nout_aft",
+   "label": "Outings (afternoon, 12\u201318)",
+   "dim": "Frequency",
+   "share": 0.011110145453109241,
+   "share_shift_days": 0.011310981736816652,
+   "direct": 0.02762739205907784,
+   "magnitude": 0.03083746679323625,
+   "change_point": 0.01832972531915301
+  },
+  {
+   "name": "a:t_wake",
+   "label": "Wake-up time",
+   "dim": "Timing",
+   "share": 0.010947200087172006,
+   "share_shift_days": 0.011913136047437552,
+   "direct": 0.03699250466923436,
+   "magnitude": 0.01683630823711531,
+   "change_point": 0.017244724107628878
+  },
+  {
+   "name": "a:longest_sleep_run",
+   "label": "Longest uninterrupted sleep",
+   "dim": "Duration",
+   "share": 0.010890021794139667,
+   "share_shift_days": 0.011964252576924388,
+   "direct": 0.050219639536648285,
+   "magnitude": 0.012742528254788499,
+   "change_point": 0.019441046268845446
+  },
+  {
+   "name": "a:min_home_active",
+   "label": "Active-at-home duration",
+   "dim": "Duration",
+   "share": 0.01062361190655591,
+   "share_shift_days": 0.011806283950947526,
+   "direct": 0.02970685679277665,
+   "magnitude": 0.017724252145757975,
+   "change_point": 0.02213911922203415
+  },
+  {
+   "name": "a:n_snack_or_drink",
+   "label": "Snack / drink bouts per day",
+   "dim": "Frequency",
+   "share": 0.01016054365777862,
+   "share_shift_days": 0.009642193764792398,
+   "direct": 0.04391490402918993,
+   "magnitude": 0.013248866926796941,
+   "change_point": 0.012146258349224753
+  },
+  {
+   "name": "a:n_personal_hygiene",
+   "label": "Personal hygiene bouts per day",
+   "dim": "Frequency",
+   "share": 0.010109569363412046,
+   "share_shift_days": 0.00888450459231114,
+   "direct": 0.04397465582382353,
+   "magnitude": 0.016605211481854416,
+   "change_point": 0.008493024999056567
+  },
+  {
+   "name": "a:out_eve",
+   "label": "Out-of-home duration (evening, 18\u201322)",
+   "dim": "Duration",
+   "share": 0.00967762276748953,
+   "share_shift_days": 0.007797231401272001,
+   "direct": 0.04769856018474183,
+   "magnitude": 0.00882643774847429,
+   "change_point": 0.011759834556776457
+  },
+  {
+   "name": "a:nswitch_night",
+   "label": "Activity switches (night, 22\u201306)",
+   "dim": "Transition",
+   "share": 0.009117533116772858,
+   "share_shift_days": 0.008919443984695226,
+   "direct": 0.03374401088899685,
+   "magnitude": 0.015625213130948726,
+   "change_point": 0.012377812765020755
+  },
+  {
+   "name": "a:zmin_bathroom",
+   "label": "Bathroom occupancy duration",
+   "dim": "Spatial pattern",
+   "share": 0.009002110504773439,
+   "share_shift_days": 0.009290616594620146,
+   "direct": 0.042690590428315855,
+   "magnitude": 0.008491528948349368,
+   "change_point": 0.011974983184326373
+  },
+  {
+   "name": "a:t_last_out",
+   "label": "Last time out of home",
+   "dim": "Timing",
+   "share": 0.008953179492146659,
+   "share_shift_days": 0.009967195490360544,
+   "direct": 0.02429711397397654,
+   "magnitude": 0.013981764437903126,
+   "change_point": 0.02394389079728355
+  },
+  {
+   "name": "a:min_rest_bouts_ge90_daytime",
+   "label": "Daytime rest in bouts >= 90 min",
+   "dim": "Duration",
+   "share": 0.008942633783199974,
+   "share_shift_days": 0.008126635904617893,
+   "direct": 0.0342761754479034,
+   "magnitude": 0.015786410443684926,
+   "change_point": 0.011806613515777564
+  },
+  {
+   "name": "a:ntoilet_night",
+   "label": "Toilet visits (night, 22\u201306)",
+   "dim": "Frequency",
+   "share": 0.00890373123128248,
+   "share_shift_days": 0.008766663165041004,
+   "direct": 0.03352192038886628,
+   "magnitude": 0.016598386760002724,
+   "change_point": 0.009519715216260825
+  },
+  {
+   "name": "a:sleep_daytime",
+   "label": "Sleep duration, 10\u201320",
+   "dim": "Duration",
+   "share": 0.008849019589396502,
+   "share_shift_days": 0.0075331953589427006,
+   "direct": 0.03989840300257468,
+   "magnitude": 0.011112279438586345,
+   "change_point": 0.009872875062396402
+  },
+  {
+   "name": "a:sleep_morn",
+   "label": "Sleep duration (morning, 06\u201312)",
+   "dim": "Duration",
+   "share": 0.008746805691871721,
+   "share_shift_days": 0.009520277278600638,
+   "direct": 0.022511183289925754,
+   "magnitude": 0.016971656414468284,
+   "change_point": 0.01658593434725104
+  },
+  {
+   "name": "a:nmeal_aft",
+   "label": "Eating occasions (afternoon, 12\u201318)",
+   "dim": "Frequency",
+   "share": 0.008677575675718764,
+   "share_shift_days": 0.008024643805518764,
+   "direct": 0.03500822872222665,
+   "magnitude": 0.01616531235812579,
+   "change_point": 0.008688258529432976
+  },
+  {
+   "name": "a:min_entering_or_leaving_home",
+   "label": "Entering / leaving home duration",
+   "dim": "Duration",
+   "share": 0.008616682446573288,
+   "share_shift_days": 0.008278566621738965,
+   "direct": 0.041698404445682014,
+   "magnitude": 0.009550147598602659,
+   "change_point": 0.0058719265634917615
+  },
+  {
+   "name": "a:longest_rest_bout_daytime",
+   "label": "Longest daytime rest bout",
+   "dim": "Duration",
+   "share": 0.00856420341707028,
+   "share_shift_days": 0.00813032460662289,
+   "direct": 0.03223131027111329,
+   "magnitude": 0.012048767011990133,
+   "change_point": 0.014974862447512182
+  },
+  {
+   "name": "a:rest_living_daytime",
+   "label": "Daytime rest in the living area",
+   "dim": "Spatial pattern",
+   "share": 0.008511599686062679,
+   "share_shift_days": 0.009177431082645682,
+   "direct": 0.023627915448117855,
+   "magnitude": 0.016323552390839862,
+   "change_point": 0.021862017935120735
+  },
+  {
+   "name": "a:nap_eve",
+   "label": "Estimated nap duration (evening, 18\u201322)",
+   "dim": "Duration",
+   "share": 0.008484555889721506,
+   "share_shift_days": 0.0073635194805454956,
+   "direct": 0.03936641337793014,
+   "magnitude": 0.01036832343682907,
+   "change_point": 0.007047488336668443
+  },
+  {
+   "name": "a:out_aft",
+   "label": "Out-of-home duration (afternoon, 12\u201318)",
+   "dim": "Duration",
+   "share": 0.00841260210012433,
+   "share_shift_days": 0.007762991337619542,
+   "direct": 0.026164345494567445,
+   "magnitude": 0.013866727851205173,
+   "change_point": 0.02001218720097774
+  },
+  {
+   "name": "a:n_breakfast",
+   "label": "Breakfast bouts per day",
+   "dim": "Frequency",
+   "share": 0.008338256977934505,
+   "share_shift_days": 0.006569062197221167,
+   "direct": 0.035614260095493976,
+   "magnitude": 0.01869840867926813,
+   "change_point": 0.00570940271075085
+  },
+  {
+   "name": "a:min_snack_or_drink",
+   "label": "Snack / drink duration",
+   "dim": "Duration",
+   "share": 0.008117802438717046,
+   "share_shift_days": 0.0074782817790220195,
+   "direct": 0.03804117277747892,
+   "magnitude": 0.00889616977813178,
+   "change_point": 0.008611898689307224
+  },
+  {
+   "name": "a:n_bed_to_toilet",
+   "label": "Bed-to-toilet bouts per day",
+   "dim": "Frequency",
+   "share": 0.008112592141462878,
+   "share_shift_days": 0.008313309214356647,
+   "direct": 0.027654646984481147,
+   "magnitude": 0.01589361061981532,
+   "change_point": 0.011587496017272927
+  },
+  {
+   "name": "a:n_doing_chores",
+   "label": "Chores bouts per day",
+   "dim": "Frequency",
+   "share": 0.008108435415257331,
+   "share_shift_days": 0.007766436032150672,
+   "direct": 0.03863318796764267,
+   "magnitude": 0.00940450224741905,
+   "change_point": 0.005054487982830763
+  },
+  {
+   "name": "a:zmin_transition",
+   "label": "Transition-zone occupancy duration",
+   "dim": "Spatial pattern",
+   "share": 0.00810068591218449,
+   "share_shift_days": 0.00784143850995203,
+   "direct": 0.03682923020499899,
+   "magnitude": 0.00995497705501203,
+   "change_point": 0.008409057624011116
+  },
+  {
+   "name": "a:active_night",
+   "label": "Active-at-home duration (night, 22\u201306)",
+   "dim": "Duration",
+   "share": 0.008033424654978966,
+   "share_shift_days": 0.007709286538959537,
+   "direct": 0.02716744494653459,
+   "magnitude": 0.01601650494638018,
+   "change_point": 0.011809190831287062
+  },
+  {
+   "name": "a:nout_eve",
+   "label": "Outings (evening, 18\u201322)",
+   "dim": "Frequency",
+   "share": 0.00796869032907759,
+   "share_shift_days": 0.007112488410426731,
+   "direct": 0.039499075210295484,
+   "magnitude": 0.009934641665466684,
+   "change_point": 0.003675920912359629
+  },
+  {
+   "name": "a:min_toileting",
+   "label": "Toileting duration",
+   "dim": "Duration",
+   "share": 0.007819429427128535,
+   "share_shift_days": 0.008145681907769476,
+   "direct": 0.028978793349749805,
+   "magnitude": 0.011598396147722694,
+   "change_point": 0.013400082080248319
+  },
+  {
+   "name": "a:min_sleep",
+   "label": "Sleep duration",
+   "dim": "Duration",
+   "share": 0.007775804398648481,
+   "share_shift_days": 0.007569255823194141,
+   "direct": 0.03766261019507402,
+   "magnitude": 0.007603733204335287,
+   "change_point": 0.014509779204706854
+  },
+  {
+   "name": "a:zmin_living_work",
+   "label": "Living / work area occupancy duration",
+   "dim": "Spatial pattern",
+   "share": 0.0077714554053222125,
+   "share_shift_days": 0.008878380110535516,
+   "direct": 0.013241234278812934,
+   "magnitude": 0.017275184593249,
+   "change_point": 0.023041202429400377
+  },
+  {
+   "name": "a:active_eve",
+   "label": "Active-at-home duration (evening, 18\u201322)",
+   "dim": "Duration",
+   "share": 0.007714249263237757,
+   "share_shift_days": 0.00737103986538397,
+   "direct": 0.03242949920505393,
+   "magnitude": 0.01099027899174973,
+   "change_point": 0.010852337118351077
+  },
+  {
+   "name": "a:ntoilet_eve",
+   "label": "Toilet visits (evening, 18\u201322)",
+   "dim": "Frequency",
+   "share": 0.0076652577562461265,
+   "share_shift_days": 0.006931068978726914,
+   "direct": 0.03742449425244855,
+   "magnitude": 0.012795970493018949,
+   "change_point": 0.00543092132555032
+  },
+  {
+   "name": "a:n_relaxing",
+   "label": "Relaxing bouts per day",
+   "dim": "Frequency",
+   "share": 0.007628598175171029,
+   "share_shift_days": 0.007489867291251795,
+   "direct": 0.03198334603651214,
+   "magnitude": 0.009579939988999107,
+   "change_point": 0.014920782491854166
+  },
+  {
+   "name": "a:min_lunch",
+   "label": "Lunch duration",
+   "dim": "Duration",
+   "share": 0.007570548314638741,
+   "share_shift_days": 0.006909975843543006,
+   "direct": 0.03687964036657827,
+   "magnitude": 0.007441966744779319,
+   "change_point": 0.005813610951700926
+  },
+  {
+   "name": "a:n_rest_bouts_ge90_daytime",
+   "label": "Daytime rest bouts >= 90 min",
+   "dim": "Frequency",
+   "share": 0.007347941964459728,
+   "share_shift_days": 0.005740109877097692,
+   "direct": 0.02279358082074614,
+   "magnitude": 0.021204424328795622,
+   "change_point": 0.009322735793428303
+  },
+  {
+   "name": "a:n_meals_total",
+   "label": "Eating occasions per day",
+   "dim": "Frequency",
+   "share": 0.007259316418553839,
+   "share_shift_days": 0.007234649295019908,
+   "direct": 0.03066756667509956,
+   "magnitude": 0.010643186234991574,
+   "change_point": 0.01116556809622123
+  },
+  {
+   "name": "a:nswitch_eve",
+   "label": "Activity switches (evening, 18\u201322)",
+   "dim": "Transition",
+   "share": 0.007222428645100828,
+   "share_shift_days": 0.0064730528109694955,
+   "direct": 0.03642081844217602,
+   "magnitude": 0.009067812547271155,
+   "change_point": 0.007172315479858236
+  },
+  {
+   "name": "a:rest_aft",
+   "label": "Rest duration (afternoon, 12\u201318)",
+   "dim": "Duration",
+   "share": 0.007044776496767227,
+   "share_shift_days": 0.007286600745780903,
+   "direct": 0.016087286339242654,
+   "magnitude": 0.013796013514728199,
+   "change_point": 0.020427711818258903
+  },
+  {
+   "name": "a:n_dressing_grooming",
+   "label": "Dressing / grooming bouts per day",
+   "dim": "Frequency",
+   "share": 0.007009289948264471,
+   "share_shift_days": 0.005447869706328464,
+   "direct": 0.03002788906719086,
+   "magnitude": 0.012925291380810923,
+   "change_point": 0.004574437992155406
+  },
+  {
+   "name": "a:min_bed_to_toilet",
+   "label": "Bed-to-toilet duration",
+   "dim": "Duration",
+   "share": 0.007001856060551472,
+   "share_shift_days": 0.007116188758644464,
+   "direct": 0.02033240641457193,
+   "magnitude": 0.014890664833030623,
+   "change_point": 0.012512171900718258
+  },
+  {
+   "name": "a:min_dressing_grooming",
+   "label": "Dressing / grooming duration",
+   "dim": "Duration",
+   "share": 0.006826127641322646,
+   "share_shift_days": 0.006146175992510259,
+   "direct": 0.03507908288995575,
+   "magnitude": 0.0054942004120471675,
+   "change_point": 0.004117103126552935
+  },
+  {
+   "name": "a:nap_min",
+   "label": "Estimated nap duration",
+   "dim": "Duration",
+   "share": 0.006823130732914857,
+   "share_shift_days": 0.006754653675357565,
+   "direct": 0.025636520013066898,
+   "magnitude": 0.00993752342692219,
+   "change_point": 0.008748700459361684
+  },
+  {
+   "name": "a:rest_eve",
+   "label": "Rest duration (evening, 18\u201322)",
+   "dim": "Duration",
+   "share": 0.006798322008023525,
+   "share_shift_days": 0.0061441699253408704,
+   "direct": 0.025789787183697854,
+   "magnitude": 0.011814282465788488,
+   "change_point": 0.013751833416711896
+  },
+  {
+   "name": "a:min_dining_total",
+   "label": "Meal duration, all meals",
+   "dim": "Duration",
+   "share": 0.006774692551814557,
+   "share_shift_days": 0.006433706716547512,
+   "direct": 0.03077434494483791,
+   "magnitude": 0.006803665155805021,
+   "change_point": 0.0088311534359813
+  },
+  {
+   "name": "a:nswitch_aft",
+   "label": "Activity switches (afternoon, 12\u201318)",
+   "dim": "Transition",
+   "share": 0.006759944737018476,
+   "share_shift_days": 0.0064808003969823395,
+   "direct": 0.02442185845596046,
+   "magnitude": 0.010620466191096991,
+   "change_point": 0.011654904715267747
+  },
+  {
+   "name": "a:main_sleep_len",
+   "label": "Main night sleep duration",
+   "dim": "Duration",
+   "share": 0.006692492984568692,
+   "share_shift_days": 0.006444635918511838,
+   "direct": 0.02145438041332354,
+   "magnitude": 0.012422779212293929,
+   "change_point": 0.014339801201392239
+  },
+  {
+   "name": "a:n_taking_medication",
+   "label": "Medication bouts per day",
+   "dim": "Frequency",
+   "share": 0.006651212205903599,
+   "share_shift_days": 0.005790477663456221,
+   "direct": 0.030573631938222455,
+   "magnitude": 0.011628786618404182,
+   "change_point": 0.0037640085949421694
+  },
+  {
+   "name": "a:n_zone_changes",
+   "label": "Zone changes per day",
+   "dim": "Transition",
+   "share": 0.006582327051019675,
+   "share_shift_days": 0.006368747352420954,
+   "direct": 0.019948589663709007,
+   "magnitude": 0.008518927607409375,
+   "change_point": 0.018193666891941955
+  },
+  {
+   "name": "a:zmin_kitchen_dining",
+   "label": "Kitchen / dining occupancy duration",
+   "dim": "Spatial pattern",
+   "share": 0.0065451935419791295,
+   "share_shift_days": 0.00624579068425439,
+   "direct": 0.02985141203796498,
+   "magnitude": 0.008066050267481887,
+   "change_point": 0.009417776112762274
+  },
+  {
+   "name": "a:n_switches",
+   "label": "Activity switches per day",
+   "dim": "Transition",
+   "share": 0.006528195836482188,
+   "share_shift_days": 0.006181821303235367,
+   "direct": 0.018759941554725015,
+   "magnitude": 0.008438561712635542,
+   "change_point": 0.018845925070192563
+  },
+  {
+   "name": "a:nap_morn",
+   "label": "Estimated nap duration (morning, 06\u201312)",
+   "dim": "Duration",
+   "share": 0.006522028979505488,
+   "share_shift_days": 0.0050406801322328875,
+   "direct": 0.03079466261354844,
+   "magnitude": 0.006801948995672859,
+   "change_point": 0.00432378515337578
+  },
+  {
+   "name": "a:main_sleep_interruptions",
+   "label": "Night sleep interruptions",
+   "dim": "Frequency",
+   "share": 0.006426198196950853,
+   "share_shift_days": 0.006212898245898069,
+   "direct": 0.019676886960959733,
+   "magnitude": 0.015222236868605873,
+   "change_point": 0.010379845141778862
+  },
+  {
+   "name": "a:nap_min_daytime",
+   "label": "Estimated nap duration, 10\u201320",
+   "dim": "Duration",
+   "share": 0.006374422856220222,
+   "share_shift_days": 0.006596896382689669,
+   "direct": 0.023746163197493765,
+   "magnitude": 0.009403688307155796,
+   "change_point": 0.008582645931629865
+  },
+  {
+   "name": "a:nap_hard_min",
+   "label": "Confident nap duration",
+   "dim": "Duration",
+   "share": 0.006371010087572543,
+   "share_shift_days": 0.006716253394012183,
+   "direct": 0.022676792816497947,
+   "magnitude": 0.011076323983220103,
+   "change_point": 0.007981951801691633
+  },
+  {
+   "name": "a:t_last_meal",
+   "label": "Last meal time",
+   "dim": "Timing",
+   "share": 0.0062833335621128245,
+   "share_shift_days": 0.006360892408588249,
+   "direct": 0.01833437814351902,
+   "magnitude": 0.012413473962219998,
+   "change_point": 0.012338898564373976
+  },
+  {
+   "name": "a:t_first_med",
+   "label": "First medication time",
+   "dim": "Timing",
+   "share": 0.0062041584195633446,
+   "share_shift_days": 0.005400984977168453,
+   "direct": 0.028772543642464933,
+   "magnitude": 0.006334119931130828,
+   "change_point": 0.005881806314629369
+  },
+  {
+   "name": "a:rest_or_sleep_daytime",
+   "label": "Rest or sleep duration, 10\u201320",
+   "dim": "Duration",
+   "share": 0.006186855121036902,
+   "share_shift_days": 0.006725214419159195,
+   "direct": 0.00935346831656931,
+   "magnitude": 0.01109654537579617,
+   "change_point": 0.022311790799079603
+  },
+  {
+   "name": "a:n_rest_bouts_ge30_daytime",
+   "label": "Daytime rest bouts >= 30 min",
+   "dim": "Frequency",
+   "share": 0.006066843330111596,
+   "share_shift_days": 0.005378487715219115,
+   "direct": 0.022222647220471625,
+   "magnitude": 0.012827698013566929,
+   "change_point": 0.01011558109481738
+  },
+  {
+   "name": "a:nmeal_night",
+   "label": "Eating occasions (night, 22\u201306)",
+   "dim": "Frequency",
+   "share": 0.006039825900140921,
+   "share_shift_days": 0.0051519964368981755,
+   "direct": 0.02099265951720913,
+   "magnitude": 0.011701123475869032,
+   "change_point": 0.008558172392061745
+  },
+  {
+   "name": "a:nswitch_morn",
+   "label": "Activity switches (morning, 06\u201312)",
+   "dim": "Transition",
+   "share": 0.00601810544896253,
+   "share_shift_days": 0.005368673988471443,
+   "direct": 0.0247754987195362,
+   "magnitude": 0.009364712810988385,
+   "change_point": 0.010492462843186431
+  },
+  {
+   "name": "a:t_first_hygiene",
+   "label": "First hygiene time",
+   "dim": "Timing",
+   "share": 0.005979235951075141,
+   "share_shift_days": 0.005736842293938242,
+   "direct": 0.023164164791046302,
+   "magnitude": 0.010649995773735918,
+   "change_point": 0.009400607189170296
+  },
+  {
+   "name": "a:ntoilet_morn",
+   "label": "Toilet visits (morning, 06\u201312)",
+   "dim": "Frequency",
+   "share": 0.0059771234690032034,
+   "share_shift_days": 0.004440060372763627,
+   "direct": 0.021680850417713445,
+   "magnitude": 0.01613091918149422,
+   "change_point": 0.006321247626320414
+  },
+  {
+   "name": "a:nmeal_morn",
+   "label": "Eating occasions (morning, 06\u201312)",
+   "dim": "Frequency",
+   "share": 0.0058333726071990765,
+   "share_shift_days": 0.005047634785148221,
+   "direct": 0.020185386054987212,
+   "magnitude": 0.01752801286259588,
+   "change_point": 0.007354474983838968
+  },
+  {
+   "name": "a:mean_rest_bout_daytime",
+   "label": "Mean daytime rest bout",
+   "dim": "Duration",
+   "share": 0.00576857141602981,
+   "share_shift_days": 0.005127146543211242,
+   "direct": 0.017617532540485665,
+   "magnitude": 0.009867620456075823,
+   "change_point": 0.014896046106692953
+  },
+  {
+   "name": "a:min_taking_medication",
+   "label": "Medication duration",
+   "dim": "Duration",
+   "share": 0.0057642183101584915,
+   "share_shift_days": 0.005156775409307899,
+   "direct": 0.028523197268844253,
+   "magnitude": 0.008128151628280766,
+   "change_point": 0.002633141399205746
+  },
+  {
+   "name": "a:n_rest_bouts_ge60_daytime",
+   "label": "Daytime rest bouts >= 60 min",
+   "dim": "Frequency",
+   "share": 0.005688118780035975,
+   "share_shift_days": 0.004444245682492589,
+   "direct": 0.020063830532276075,
+   "magnitude": 0.014641578005885097,
+   "change_point": 0.009611031092516197
+  },
+  {
+   "name": "a:n_lunch",
+   "label": "Lunch bouts per day",
+   "dim": "Frequency",
+   "share": 0.00565297347858659,
+   "share_shift_days": 0.004403680339664838,
+   "direct": 0.018117679651281225,
+   "magnitude": 0.01662951133472085,
+   "change_point": 0.005999156007829845
+  },
+  {
+   "name": "a:min_rest_bouts_ge60_daytime",
+   "label": "Daytime rest in bouts >= 60 min",
+   "dim": "Duration",
+   "share": 0.005402028382715753,
+   "share_shift_days": 0.004723924317533173,
+   "direct": 0.01494387714388887,
+   "magnitude": 0.010809009892433531,
+   "change_point": 0.013441810680892294
+  },
+  {
+   "name": "a:n_bathroom_visits",
+   "label": "Bathroom visits per day",
+   "dim": "Spatial pattern",
+   "share": 0.005327109087490231,
+   "share_shift_days": 0.004850269429253328,
+   "direct": 0.017871753077543646,
+   "magnitude": 0.00833701319508639,
+   "change_point": 0.012046160174616393
+  },
+  {
+   "name": "a:nap_plus_daytime_sleep",
+   "label": "Nap + daytime sleep duration",
+   "dim": "Duration",
+   "share": 0.0052731205537592625,
+   "share_shift_days": 0.004997575961524064,
+   "direct": 0.015208274585073608,
+   "magnitude": 0.011929481296535352,
+   "change_point": 0.009151589737720033
+  },
+  {
+   "name": "a:min_doing_chores",
+   "label": "Chores duration",
+   "dim": "Duration",
+   "share": 0.005205932742093217,
+   "share_shift_days": 0.00508060085495466,
+   "direct": 0.025867942044088564,
+   "magnitude": 0.006147324076884851,
+   "change_point": 0.003554133050988453
+  },
+  {
+   "name": "a:n_toilet_total",
+   "label": "Toilet visits per day",
+   "dim": "Frequency",
+   "share": 0.005190895234041893,
+   "share_shift_days": 0.0049735479512327515,
+   "direct": 0.015531919929541217,
+   "magnitude": 0.009598113422370814,
+   "change_point": 0.011533600255885228
+  },
+  {
+   "name": "a:min_relaxing",
+   "label": "Relaxing duration",
+   "dim": "Duration",
+   "share": 0.005189971715729635,
+   "share_shift_days": 0.0051358732039322695,
+   "direct": 0.013346283715993598,
+   "magnitude": 0.007637603368484149,
+   "change_point": 0.018281993624178053
+  },
+  {
+   "name": "a:min_rest_bouts_ge30_daytime",
+   "label": "Daytime rest in bouts >= 30 min",
+   "dim": "Duration",
+   "share": 0.005051722686450343,
+   "share_shift_days": 0.004730236673966919,
+   "direct": 0.012387814611801726,
+   "magnitude": 0.008923123303866052,
+   "change_point": 0.015534183106278814
+  },
+  {
+   "name": "a:min_breakfast",
+   "label": "Breakfast duration",
+   "dim": "Duration",
+   "share": 0.004887490330661421,
+   "share_shift_days": 0.0039464555115821046,
+   "direct": 0.023165862971637932,
+   "magnitude": 0.0064773243440900755,
+   "change_point": 0.004860614410263986
+  },
+  {
+   "name": "a:t_first_meal",
+   "label": "First meal time",
+   "dim": "Timing",
+   "share": 0.004845474975078033,
+   "share_shift_days": 0.004532704795668866,
+   "direct": 0.012582642658014792,
+   "magnitude": 0.011681616571076983,
+   "change_point": 0.011176336314059655
+  },
+  {
+   "name": "a:ntoilet_aft",
+   "label": "Toilet visits (afternoon, 12\u201318)",
+   "dim": "Frequency",
+   "share": 0.004836219249370726,
+   "share_shift_days": 0.0036490244603601106,
+   "direct": 0.015848319497358085,
+   "magnitude": 0.012055299861407584,
+   "change_point": 0.007085417600851762
+  },
+  {
+   "name": "a:nap_aft",
+   "label": "Estimated nap duration (afternoon, 12\u201318)",
+   "dim": "Duration",
+   "share": 0.004614069273533277,
+   "share_shift_days": 0.0047873074889621305,
+   "direct": 0.011712579877910963,
+   "magnitude": 0.010207929918479805,
+   "change_point": 0.00965658034723506
+  },
+  {
+   "name": "a:n_toileting",
+   "label": "Toileting bouts per day",
+   "dim": "Frequency",
+   "share": 0.0043247497026587265,
+   "share_shift_days": 0.0038250712007434767,
+   "direct": 0.012643570404384947,
+   "magnitude": 0.009483274621752073,
+   "change_point": 0.009155035648931753
+  },
+  {
+   "name": "a:nout_night",
+   "label": "Outings (night, 22\u201306)",
+   "dim": "Frequency",
+   "share": 0.002066866363089489,
+   "share_shift_days": 0.0019228706932113207,
+   "direct": 0.008877380990655999,
+   "magnitude": 0.001790549296757545,
+   "change_point": 0.002262174907773128
+  },
+  {
+   "name": "a:sleep_aft",
+   "label": "Sleep duration (afternoon, 12\u201318)",
+   "dim": "Duration",
+   "share": 0.001860104769721958,
+   "share_shift_days": 0.0017825273216333668,
+   "direct": 0.0077773754027011975,
+   "magnitude": 0.002253564920702627,
+   "change_point": 0.0023051722463918577
+  }
+ ],
+ "dimensions": [
+  {
+   "dim": "Timing",
+   "n_features": 8,
+   "share": 0.07728816546526576,
+   "share_shift_days": 0.08157553876734044,
+   "per_feature": 0.00966102068315822
+  },
+  {
+   "dim": "Duration",
+   "n_features": 51,
+   "share": 0.46644776446598835,
+   "share_shift_days": 0.4680532391827347,
+   "per_feature": 0.00914603459737232
+  },
+  {
+   "dim": "Frequency",
+   "n_features": 33,
+   "share": 0.3085479996246347,
+   "share_shift_days": 0.29744884412629463,
+   "per_feature": 0.009349939382564688
+  },
+  {
+   "dim": "Transition",
+   "n_features": 6,
+   "share": 0.04222853483535655,
+   "share_shift_days": 0.03979253983677482,
+   "per_feature": 0.0070380891392260924
+  },
+  {
+   "dim": "Spatial pattern",
+   "n_features": 11,
+   "share": 0.1054875356087546,
+   "share_shift_days": 0.1131298380868553,
+   "per_feature": 0.009589775964432235
+  }
+ ]
+}

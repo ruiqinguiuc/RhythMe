@@ -1,0 +1,202 @@
+{
+ "definition": "mean of the 5 largest |mean z| over the true shift days, ground-truth timeline, baseline SDs",
+ "cut": [
+  1.1220539410909016,
+  2.195988575617472
+ ],
+ "noise_floor_median": 0.4164591431617737,
+ "spearman_top5_vs_rms": 0.9816376350908484,
+ "tau": 0.9277588129043579,
+ "levels": {
+  "mild": {
+   "n": 284,
+   "magnitude_range": [
+    0.29804641008377075,
+    1.1212875843048096
+   ],
+   "magnitude_median": 0.7198708951473236,
+   "n_original": 200,
+   "n_added": 84,
+   "detected": 0.647887323943662,
+   "shift_day_recall": 0.6991606084229228,
+   "p_shift_mean": 0.6820515394210815,
+   "onset_median": 14.0,
+   "onset_within7": 0.3532608695652174,
+   "onset_within14": 0.5108695652173914,
+   "causal_detected": 0.5492957746478874,
+   "causal_delay_median": 47.5,
+   "causal_within30": 0.16901408450704225,
+   "scenarios": {
+    "big_home_care": 45,
+    "big_meal_service": 30,
+    "big_new_outing": 20,
+    "big_stop_driving": 19,
+    "big_seasonal_winter": 17,
+    "drug_beta_blocker": 12
+   }
+  },
+  "moderate": {
+   "n": 284,
+   "magnitude_range": [
+    1.1224371194839478,
+    2.1948351860046387
+   ],
+   "magnitude_median": 1.6072030067443848,
+   "n_original": 175,
+   "n_added": 109,
+   "detected": 0.9577464788732394,
+   "shift_day_recall": 0.9407258289996085,
+   "p_shift_mean": 0.9312477111816406,
+   "onset_median": 3.0,
+   "onset_within7": 0.6801470588235294,
+   "onset_within14": 0.7610294117647058,
+   "causal_detected": 0.9577464788732394,
+   "causal_delay_median": 25.0,
+   "causal_within30": 0.6373239436619719,
+   "scenarios": {
+    "big_grandchild_care": 28,
+    "big_sleep_delay": 26,
+    "big_sleep_advance": 25,
+    "big_stop_driving": 18,
+    "big_dog_walks": 16,
+    "big_retirement": 16
+   }
+  },
+  "severe": {
+   "n": 284,
+   "magnitude_range": [
+    2.1982953548431396,
+    7.701443672180176
+   ],
+   "magnitude_median": 3.221717357635498,
+   "n_original": 177,
+   "n_added": 107,
+   "detected": 0.9577464788732394,
+   "shift_day_recall": 0.9626700533010064,
+   "p_shift_mean": 0.9531348943710327,
+   "onset_median": 1.5,
+   "onset_within7": 0.7610294117647058,
+   "onset_within14": 0.8382352941176471,
+   "causal_detected": 0.9471830985915493,
+   "causal_delay_median": 18.0,
+   "causal_within30": 0.7288732394366197,
+   "scenarios": {
+    "big_new_hobby_work": 38,
+    "big_room_move": 34,
+    "big_dog_walks": 26,
+    "big_grandchild_care": 19,
+    "big_sleep_delay": 19,
+    "big_new_outing": 11
+   }
+  }
+ },
+ "deciles": [
+  {
+   "lo": 0.29804641008377075,
+   "hi": 0.5912833213806152,
+   "n": 86,
+   "detected": 0.26744186046511625,
+   "causal_detected": 0.12790697674418605
+  },
+  {
+   "lo": 0.5912833213806152,
+   "hi": 0.8184831857681275,
+   "n": 85,
+   "detected": 0.7176470588235294,
+   "causal_detected": 0.5764705882352941
+  },
+  {
+   "lo": 0.8184831857681275,
+   "hi": 1.0571965575218203,
+   "n": 85,
+   "detected": 0.8705882352941177,
+   "causal_detected": 0.8235294117647058
+  },
+  {
+   "lo": 1.0571965575218203,
+   "hi": 1.2955673217773438,
+   "n": 85,
+   "detected": 0.9529411764705882,
+   "causal_detected": 0.9529411764705882
+  },
+  {
+   "lo": 1.2955673217773438,
+   "hi": 1.6072030067443848,
+   "n": 85,
+   "detected": 0.9647058823529412,
+   "causal_detected": 0.9529411764705882
+  },
+  {
+   "lo": 1.6072030067443848,
+   "hi": 1.979848337173462,
+   "n": 85,
+   "detected": 0.9411764705882353,
+   "causal_detected": 0.9647058823529412
+  },
+  {
+   "lo": 1.979848337173462,
+   "hi": 2.3110677719116213,
+   "n": 85,
+   "detected": 0.9647058823529412,
+   "causal_detected": 0.9411764705882353
+  },
+  {
+   "lo": 2.3110677719116213,
+   "hi": 3.0076375007629403,
+   "n": 85,
+   "detected": 0.9647058823529412,
+   "causal_detected": 0.9647058823529412
+  },
+  {
+   "lo": 3.0076375007629403,
+   "hi": 3.789168286323547,
+   "n": 85,
+   "detected": 0.9529411764705882,
+   "causal_detected": 0.9294117647058824
+  },
+  {
+   "lo": 3.789168286323547,
+   "hi": 7.701443672180176,
+   "n": 86,
+   "detected": 0.9534883720930233,
+   "causal_detected": 0.9534883720930233
+  }
+ ],
+ "onset_day_min": 73,
+ "noise_floor_q": [
+  0.3738902062177658,
+  0.4164591431617737,
+  0.4888647496700287,
+  0.6157369345426559
+ ],
+ "progress": {
+  "up to 1/3 of the full change": {
+   "n": 9439,
+   "runs": 348,
+   "recall": 0.47229579404597943,
+   "as_normal": 0.5177455238902426,
+   "p_shift_mean": 0.4787493348121643
+  },
+  "1/3 to 2/3": {
+   "n": 10007,
+   "runs": 344,
+   "recall": 0.8179274507844508,
+   "as_normal": 0.17757569701209153,
+   "p_shift_mean": 0.8060475587844849
+  },
+  "2/3 to full": {
+   "n": 27230,
+   "runs": 402,
+   "recall": 0.8264781491002571,
+   "as_normal": 0.168160117517444,
+   "p_shift_mean": 0.81488436460495
+  },
+  "full change": {
+   "n": 114101,
+   "runs": 793,
+   "recall": 0.9107282144766479,
+   "as_normal": 0.08674770597978984,
+   "p_shift_mean": 0.8969327807426453
+  }
+ }
+}

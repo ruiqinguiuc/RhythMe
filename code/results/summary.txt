@@ -1,0 +1,41 @@
+== Synthetic homes: 1000 trajectories, personal baseline 28 days, held-out homes ==
+HAR cross-home (sampled rows): activity 94.99 % top-1 / 86.61 macro-F1, zone 97.82 / 90.42
+HAR personalised, every minute, all     : activity 99.23 / 97.52, zone 99.55 / 98.41  (513.9 M minutes)
+HAR personalised, every minute, original: activity 99.27 / 97.54, zone 99.58 / 98.46  (360.2 M minutes)
+HAR personalised, every minute, added   : activity 99.14 / 97.48, zone 99.47 / 98.30  (153.7 M minutes)
+   homes: {'min': 96.72, 'max': 99.85, 'median': 99.35, 'lowest': ['hh101', 'hh114', 'tm003']} | consistency gate, non-default reference: {'hh101': ['01_baseline', 'None']}
+Day state: 337000 days, accuracy 88.1 %, macro-F1 0.773, recall normal / shift / temporary 93.0 / 86.5 / 41.2 %, precision 85.1 / 92.2 / 77.0 %
+   original 700: 86.1 % (temporary recall 26.3 %) | added 300: 92.9 % (temporary recall 53.2 %, precision 87.0 %)
+   temporary recall by episode length (days): {'1-3': '33.9 % of 1229', '4-7': '45.1 % of 6087', '8-14': '74.3 % of 2069', '15-30': '30.5 % of 82', '31-400': '0.9 % of 2032'}
+Persistent shifts (k = 7, threshold 0.928): detected 85.4 % of 852 (original 81.3 %, added 93.0 %), baselines flagged 5.0 %, temporary-only trajectories flagged 8.3 % of 48
+   onset all     : median |error| 4 d, within 7 d 62.8 %, > 30 d late 14.3 %, > 30 d early 1.1 %  (n = 728)
+   onset original: median |error| 7 d, within 7 d 51.4 %, > 30 d late 21.6 %, > 30 d early 0.4 %  (n = 449)
+   onset added   : median |error| 2 d, within 7 d 81.0 %, > 30 d late 2.5 %, > 30 d early 2.2 %  (n = 279)
+   main behaviour change (detected shifts): {'pred|proxy': '82.3 % of 728', 'pred|hybrid2': '80.4 % of 728'}
+   scenario type (detected shifts, 42 types): top-1 72.8 %, top-3 87.9 %
+Reference, ground-truth activity timeline: days 91.1 %, detected 90.4 %, onset median 3 d
+== Real homes ==
+hh120: HAR after the baseline, zero-shot 51.7 % -> fine-tuned 88.4 % (macro-F1 61.7); zone 82.7 -> 95.4 %
+hh115: HAR after the baseline, zero-shot 44.6 % -> fine-tuned 85.5 % (macro-F1 49.0); zone 73.9 -> 92.7 %
+hh113: HAR after the baseline, zero-shot 40.4 % -> fine-tuned 84.9 % (macro-F1 54.7); zone 66.3 -> 91.7 %
+tm010: HAR after the baseline, zero-shot 47.2 % -> fine-tuned 90.7 % (macro-F1 64.1); zone 76.6 -> 93.2 %
+hh113: reported change 2011-08-01, baseline until 2011-07-13 (exclusive), 17 unoccupied days
+   ft   detected True, onset 2011-08-02, alarm 2011-08-17, 72.2 % of 464 days above the threshold, first segments [('2011-08-11', 20), ('2011-09-01', 8), ('2012-02-07', 270)] | cut before the reported change: detected False (longest run 3 d) | empty days kept: detected True, alarm 2011-08-16
+   zero detected True, onset 2011-07-20, alarm 2011-07-27, 98.3 % of 464 days above the threshold, first segments [('2011-07-21', 456)] | cut before the reported change: detected False (longest run 5 d) | empty days kept: detected True, alarm 2011-08-15
+   ann  detected True, onset 2011-07-31, alarm 2011-08-25, 81.7 % of 464 days above the threshold, first segments [('2011-08-19', 9), ('2011-09-13', 44), ('2012-01-03', 305)] | cut before the reported change: detected False (longest run 6 d) | empty days kept: detected True, alarm 2011-08-16
+hh115: reported change 2012-04-14, baseline until 2011-07-21 (exclusive), 19 unoccupied days
+   ft   detected True, onset 2011-12-28, alarm 2012-03-23, 11.8 % of 272 days above the threshold, first segments [('2012-03-17', 7), ('2012-04-01', 19)] | cut before the reported change: detected True (longest run 118 d) | empty days kept: detected True, alarm 2012-04-17
+   zero detected True, onset 2011-12-13, alarm 2012-04-15, 13.6 % of 272 days above the threshold, first segments [('2012-04-09', 12)] | cut before the reported change: detected True (longest run 140 d) | empty days kept: detected True, alarm 2012-04-20
+   ann  detected True, onset 2012-01-11, alarm 2012-02-09, 30.1 % of 272 days above the threshold, first segments [('2012-02-03', 77)] | cut before the reported change: detected True (longest run 118 d) | empty days kept: detected True, alarm 2012-02-02
+hh120: reported change 2012-03-05, baseline until 2012-02-25 (exclusive), 0 unoccupied days
+   ft   detected True, onset 2012-03-01, alarm 2012-03-11, 71.4 % of 35 days above the threshold, first segments [('2012-03-05', 19)] | cut before the reported change: detected False (longest run 0 d)
+   zero detected False, onset None, alarm None, 0.0 % of 35 days above the threshold, first segments [] | cut before the reported change: detected False (longest run 0 d)
+   ann  detected True, onset 2012-02-25, alarm 2012-03-05, 94.3 % of 35 days above the threshold, first segments [('2012-02-28', 32)] | cut before the reported change: detected False (longest run 1 d)
+tm010: reported change 2019-04-18, baseline until 2019-04-24 (exclusive), 0 unoccupied days
+   ft   detected False, onset None, alarm None, 3.1 % of 32 days above the threshold, first segments [] | cut before the reported change: detected False (longest run 0 d)
+   zero detected False, onset None, alarm None, 0.0 % of 32 days above the threshold, first segments [] | cut before the reported change: detected False (longest run 1 d)
+   ann  detected True, onset 2019-05-08, alarm 2019-05-20, 37.5 % of 32 days above the threshold, first segments [('2019-05-14', 12)] | cut before the reported change: detected False (longest run 0 d)
+hh113_first365: reported change 2011-08-01, baseline until 2011-07-13 (exclusive), 17 unoccupied days
+   ft   detected True, onset 2011-07-19, alarm 2011-07-27, 97.5 % of 322 days above the threshold, first segments [('2011-07-21', 314)]
+   zero detected True, onset 2011-07-20, alarm 2011-07-27, 97.5 % of 322 days above the threshold, first segments [('2011-07-21', 314)]
+   ann  detected True, onset 2011-07-31, alarm 2011-08-25, 74.5 % of 322 days above the threshold, first segments [('2011-08-19', 9), ('2011-09-12', 50), ('2012-01-11', 155)]

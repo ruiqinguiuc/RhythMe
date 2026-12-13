@@ -1,0 +1,82 @@
+{
+ "tau": 0.9279589056968689,
+ "variants": {
+  "all features": {
+   "detected": 0.8544600938967136,
+   "flagged_baseline": 0.05,
+   "p_shift_on_shift_days": 0.8528094291687012,
+   "shift_recall": 0.8649433687654329,
+   "day_acc": 0.881433234421365
+  },
+  "without Timing": {
+   "detected": 0.8368544600938967,
+   "flagged_baseline": 0.03,
+   "p_shift_on_shift_days": 0.8376069664955139,
+   "shift_recall": 0.8480690646050119,
+   "day_acc": 0.8767210682492581
+  },
+  "without Duration": {
+   "detected": 0.6924882629107981,
+   "flagged_baseline": 0.0,
+   "p_shift_on_shift_days": 0.6939029097557068,
+   "shift_recall": 0.7010455475596634,
+   "day_acc": 0.8234540059347181
+  },
+  "without Frequency": {
+   "detected": 0.7359154929577465,
+   "flagged_baseline": 0.0,
+   "p_shift_on_shift_days": 0.7431696057319641,
+   "shift_recall": 0.7497341037586222,
+   "day_acc": 0.8454480712166172
+  },
+  "without Transition": {
+   "detected": 0.8497652582159625,
+   "flagged_baseline": 0.03,
+   "p_shift_on_shift_days": 0.8468109369277954,
+   "shift_recall": 0.858617837128445,
+   "day_acc": 0.8789080118694362
+  },
+  "without Spatial pattern": {
+   "detected": 0.8110328638497653,
+   "flagged_baseline": 0.04,
+   "p_shift_on_shift_days": 0.8277031183242798,
+   "shift_recall": 0.8415258401388258,
+   "day_acc": 0.8745964391691394
+  },
+  "only Timing": {
+   "detected": 0.12206572769953052,
+   "flagged_baseline": 0.0,
+   "p_shift_on_shift_days": 0.13584861159324646,
+   "shift_recall": 0.12943393644613346,
+   "day_acc": 0.5506023738872403
+  },
+  "only Duration": {
+   "detected": 0.6009389671361502,
+   "flagged_baseline": 0.0,
+   "p_shift_on_shift_days": 0.6240228414535522,
+   "shift_recall": 0.6306001480311239,
+   "day_acc": 0.7916379821958457
+  },
+  "only Frequency": {
+   "detected": 0.41901408450704225,
+   "flagged_baseline": 0.0,
+   "p_shift_on_shift_days": 0.46647486090660095,
+   "shift_recall": 0.46426416713833446,
+   "day_acc": 0.7115252225519287
+  },
+  "only Transition": {
+   "detected": 0.014084507042253521,
+   "flagged_baseline": 0.0,
+   "p_shift_on_shift_days": 0.02711188606917858,
+   "shift_recall": 0.018821100032964916,
+   "day_acc": 0.49791394658753707
+  },
+  "only Spatial pattern": {
+   "detected": 0.13028169014084506,
+   "flagged_baseline": 0.0,
+   "p_shift_on_shift_days": 0.16324609518051147,
+   "shift_recall": 0.15079893268315742,
+   "day_acc": 0.560646884272997
+  }
+ }
+}

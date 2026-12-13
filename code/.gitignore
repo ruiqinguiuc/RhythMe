@@ -1,0 +1,7 @@
+# macOS and Python
+.DS_Store
+__pycache__/
+*.pyc
+
+# Logs of a local run
+results/logs/
